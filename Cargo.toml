@@ -1,0 +1,8 @@
+[package]
+name = "aleth"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+oxc = "0.93.0"
+oxc_ast_visit = "0.93.0"
